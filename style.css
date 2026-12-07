@@ -1297,17 +1297,17 @@ background:
   justify-content: center;
   gap: 10px;
   padding: 13px 19px;
-  color: #202020;
-  background: rgba(255, 255, 255, 0.96);
-  border: 1px solid rgba(0, 167, 255, 0.35);
+  color: #103565;
+  background: linear-gradient(135deg, #eaf8ff 0%, #d9f1ff 100%);
+  border: 1px solid rgba(0, 167, 255, 0.42);
   border-radius: 999px;
-  box-shadow: 0 5px 18px rgba(24, 65, 95, 0.12);
+  box-shadow: 0 5px 18px rgba(16, 53, 101, 0.14);
   text-decoration: none;
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .sticky-email i {
-  color: #00a7ff;
+  color: #008fda;
   font-size: 1rem;
 }
 
@@ -1319,9 +1319,10 @@ background:
 
 .sticky-email:hover,
 .sticky-email:focus-visible {
-  color: #202020;
+  color: #103565;
   border-color: #00a7ff;
-  box-shadow: 0 8px 22px rgba(24, 65, 95, 0.17);
+  background: linear-gradient(135deg, #def3ff 0%, #ccecff 100%);
+  box-shadow: 0 8px 22px rgba(16, 53, 101, 0.19);
   transform: translateY(-3px);
   outline: none;
 }
