@@ -1279,3 +1279,60 @@ background:
   transform: translateY(-2px);
   z-index: 100;
 }
+
+
+/* About section: keep the expanded copy comfortable to read */
+.about-inner {
+  align-items: center;
+}
+
+.about-text {
+  flex: 1 1 60%;
+}
+
+.about-gif {
+  flex: 0 1 320px;
+  min-width: 0;
+}
+
+.about p + p {
+  margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  .about {
+    padding: 2.5rem 1rem;
+  }
+
+  .about-inner {
+    min-height: 0;
+    width: 100%;
+    padding: 28px 22px;
+    gap: 1.25rem;
+  }
+
+  .about-text {
+    width: 100%;
+    text-align: left;
+  }
+
+  .about h2 {
+    text-align: center;
+    font-size: 2rem;
+  }
+
+  .about p {
+    max-width: none;
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+
+  .about-gif {
+    width: 100%;
+    flex: 0 1 auto;
+  }
+
+  .about-gif img {
+    max-width: 220px;
+  }
+}
