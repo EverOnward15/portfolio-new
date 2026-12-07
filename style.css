@@ -1288,67 +1288,58 @@ background:
 /* === Floating Email Contact === */
 .sticky-email {
   position: fixed;
-  top: 50%;
-  right: 18px;
+  right: 24px;
+  bottom: 24px;
   z-index: 900;
-  display: flex;
-  flex-direction: column;
+  display: inline-flex;
+  flex-direction: row;
   align-items: center;
   justify-content: center;
   gap: 10px;
-  padding: 18px 13px;
-  color: #ffffff;
-  background: linear-gradient(160deg, #103565, #00a7ff);
-  border: 1px solid rgba(255, 255, 255, 0.28);
+  padding: 13px 19px;
+  color: #202020;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(0, 167, 255, 0.35);
   border-radius: 999px;
-  box-shadow: 0 8px 24px rgba(16, 53, 101, 0.2);
+  box-shadow: 0 5px 18px rgba(24, 65, 95, 0.12);
   text-decoration: none;
-  transform: translateY(-50%);
-  transition: right 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .sticky-email i {
-  font-size: 1.05rem;
+  color: #00a7ff;
+  font-size: 1rem;
 }
 
 .sticky-email span {
-  writing-mode: vertical-rl;
-  transform: rotate(180deg);
-  font-size: 0.78rem;
+  font-size: 0.88rem;
   font-weight: 700;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.01em;
 }
 
 .sticky-email:hover,
 .sticky-email:focus-visible {
-  right: 22px;
-  color: #ffffff;
-  box-shadow: 0 12px 30px rgba(16, 53, 101, 0.3);
+  color: #202020;
+  border-color: #00a7ff;
+  box-shadow: 0 8px 22px rgba(24, 65, 95, 0.17);
+  transform: translateY(-3px);
   outline: none;
 }
 
 @media (max-width: 768px) {
   .sticky-email {
-    top: auto;
     right: 16px;
     bottom: max(16px, env(safe-area-inset-bottom));
-    flex-direction: row;
-    gap: 9px;
-    padding: 12px 17px;
-    transform: none;
-    border-radius: 999px;
-    box-shadow: 0 6px 20px rgba(16, 53, 101, 0.24);
+    padding: 12px 16px;
   }
 
   .sticky-email span {
-    writing-mode: horizontal-tb;
-    transform: none;
-    font-size: 0.82rem;
+    font-size: 0.84rem;
   }
 
   .sticky-email:hover,
   .sticky-email:focus-visible {
-    right: 16px;
+    transform: none;
   }
 }
 
