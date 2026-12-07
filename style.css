@@ -1283,3 +1283,77 @@ background:
   transform: translateY(-2px);
   z-index: 100;
 }
+
+
+/* === Floating Email Contact === */
+.sticky-email {
+  position: fixed;
+  top: 50%;
+  right: 18px;
+  z-index: 900;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 13px;
+  color: #ffffff;
+  background: linear-gradient(160deg, #103565, #00a7ff);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  box-shadow: 0 8px 24px rgba(16, 53, 101, 0.2);
+  text-decoration: none;
+  transform: translateY(-50%);
+  transition: right 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.sticky-email i {
+  font-size: 1.05rem;
+}
+
+.sticky-email span {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.sticky-email:hover,
+.sticky-email:focus-visible {
+  right: 22px;
+  color: #ffffff;
+  box-shadow: 0 12px 30px rgba(16, 53, 101, 0.3);
+  outline: none;
+}
+
+@media (max-width: 768px) {
+  .sticky-email {
+    top: auto;
+    right: 16px;
+    bottom: max(16px, env(safe-area-inset-bottom));
+    flex-direction: row;
+    gap: 9px;
+    padding: 12px 17px;
+    transform: none;
+    border-radius: 999px;
+    box-shadow: 0 6px 20px rgba(16, 53, 101, 0.24);
+  }
+
+  .sticky-email span {
+    writing-mode: horizontal-tb;
+    transform: none;
+    font-size: 0.82rem;
+  }
+
+  .sticky-email:hover,
+  .sticky-email:focus-visible {
+    right: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sticky-email {
+    transition: none;
+  }
+}
